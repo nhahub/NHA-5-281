@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Terraform local state, plans, and credentials
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+crash.log
+terraform-state-backup*.json
+
+# Ansible local and sensitive files
+*.retry
+vault-password*
+secrets*
+
+# Local backups and credentials
+*.backup
+*.bak
+*.pem
+*.key
+credentials
+vault-password*
+*.opensky-backup
